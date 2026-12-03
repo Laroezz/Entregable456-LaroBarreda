@@ -4,12 +4,85 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Menu del Restaurante</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header>
     <p class="saludo">Bienvenido, es hora de crear tu menu</p>
   </header>
+<div class="contenedor">
+    <div class="principal">
+      <p class="subtitulo-arriba">Escoge tus comidas</p>
+      <h1>Hoy, el menu lo eliges tu.</h1>
+      <p>Un principal, un postre y una bebida. Combina tus favoritos y guarda tu menu.</p>
+    </div>
+<div class="columnas">
 
+      <div class="carta">
+        <div class="aviso">
+          <div>
+            <p class="titulo-aviso">Una carta diferente en cada visita</p>
+            <p>Esta es tu seleccion aleatoria de hoy. ¿Qué te apetece?</p>
+          </div>
+          <button type="button" id="btn-otras-opciones" class="btn-secundario">Otras opciones</button>
+        </div>
+
+        <div id="principales" class="seccion">
+          <div class="titulo-seccion">
+            <h2>01 Platos principales</h2>
+            <p>Elige una de las 4 opciones en carta</p>
+          </div>
+          <div id="lista-principales" class="rejilla"></div>
+        </div>
+
+        <div id="postres" class="seccion">
+          <div class="titulo-seccion">
+            <h2>02 Postres</h2>
+            <p>Elige una de las 4 opciones en carta</p>
+          </div>
+          <div id="lista-postres" class="rejilla"></div>
+        </div>
+
+        <div id="bebidas" class="seccion">
+          <div class="titulo-seccion">
+            <h2>03 Bebidas</h2>
+            <p>Elige una de las 2 opciones en carta</p>
+          </div>
+          <div id="lista-bebidas" class="rejilla dos-col"></div>
+        </div>
+   </div>
+
+ 
+   <div class="panel-menu">
+        <div class="titulo-seccion">
+          <div>
+            <h2>Mi menu</h2>
+            <p>Tu combinacion, a tu manera.</p>
+          </div>
+          <span id="contador-menu" class="etiqueta">0 / 3</span>
+        </div>
+
+        <p id="mensaje-estado" class="mensaje oculto"></p>
+
+        <div id="huecos-menu" class="huecos"></div>
+
+        <div class="acciones-menu">
+          <button type="button" id="btn-guardar">Guardar menu</button>
+          <button type="button" id="btn-borrar" class="btn-borrar">Borrar menu</button>
+        </div>
+
+        <p class="nota">Solo se guarda cuando tengas elegido 1 principal, 1 postre y 1 bebida.</p>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="pie">
+    <a href="#" class="logo">a tu gusto.</a>
+    <p>De nuestra cocina a tu mesa. Tu decides la combinacion.</p>
+    <p>Hecho para disfrutar.</p>
+  </div>
+
+  <script type="module" src="js/script.js"></script>
 </body>
-<script ></script>
 </html>
