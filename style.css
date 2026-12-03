@@ -1,0 +1,169 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+}
+
+.contenedor {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.columnas {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.carta {
+    flex: 2;
+    background: white;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+}
+
+.panel-menu {
+    flex: 1;
+    background: white;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+}
+
+.aviso {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #f9f9f9;
+    padding: 10px 15px;
+    border: 1px solid #ddd;
+    margin-bottom: 20px;
+}
+
+.rejilla {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.rejilla.dos-col {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.tarjeta-plato {
+    border: 2px solid #ddd;
+    border-radius: 6px;
+    padding: 10px;
+    text-align: center;
+    cursor: pointer;
+}
+
+.tarjeta-plato:hover {
+    border-color: #999;
+}
+
+.tarjeta-plato img {
+    width: 100%;
+    height: 90px;
+    object-fit: contain;
+}
+
+.tarjeta-plato.seleccionado {
+    border-color: #2e7d32;
+    background-color: #edf7ed;
+    font-weight: bold;
+}
+
+.hueco-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border: 1px solid #ddd;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+}
+
+.hueco-item img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+}
+
+.hueco-item.vacio {
+    color: #777;
+    font-style: italic;
+}
+
+button {
+    padding: 8px 14px;
+    border: 1px solid #333;
+    background: #333;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+#btn-guardar {
+    background: #2e7d32;
+    border-color: #2e7d32;
+}
+
+.btn-borrar {
+    background: #c62828;
+    border-color: #c62828;
+}
+
+.mensaje {
+    padding: 8px 12px;
+    border-radius: 4px;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.oculto { 
+    display: none; 
+}
+.exito { 
+    background: #edf7ed; 
+    color: #1b5e20; 
+    border: 1px solid #a5d6a7; 
+}
+.error { 
+    background: #fdecea; 
+    color: #b71c1c; 
+    border: 1px solid #ef9a9a; 
+}
+.info  { 
+    background: #e8f4fd; 
+    color: #0d47a1; 
+    border: 1px solid #90caf9; 
+}
+
+.pie {
+    text-align: center;
+    margin-top: 30px;
+    color: #666;
+    font-size: 14px;
+}
+
+.dish-card img {
+  width: 100%;
+  height: 120px;
+  object-fit: contain;
+}
+
+.profile-item img {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+}
+
