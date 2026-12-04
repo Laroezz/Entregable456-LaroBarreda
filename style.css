@@ -73,8 +73,8 @@ body {
 }
 
 .tarjeta-plato.seleccionado {
-    border-color: #2e7d32;
-    background-color: #edf7ed;
+    border-color: #d86207;
+    background-color: #d78741;
     font-weight: bold;
 }
 
@@ -166,4 +166,6 @@ button:hover {
   height: 80px;
   object-fit: contain;
 }
+
+
 
