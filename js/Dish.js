@@ -24,14 +24,13 @@ createCard() {
   return div;
 }
 
-
   setSelected(seleccionado) {
-    if (!this.element) return;
-
-    if (seleccionado) {
-      this.element.classList.add("seleccionado");
-    } else {
-      this.element.classList.remove("seleccionado");
-    }
+    if (this.element) {
+      if (seleccionado) {
+        this.element.classList.add("seleccionado");
+      } else {
+        this.element.classList.remove("seleccionado");
+      }
+    }  
   }
 }
